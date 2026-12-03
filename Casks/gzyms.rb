@@ -1,6 +1,6 @@
 cask "gzyms" do
-  version "0.3.0"
-  sha256 "b60cadfe9ad58c7a363422f9497b18ea4895e3f27fbd1dbaf1484dffe427dee6"
+  version "0.3.1"
+  sha256 "3232527a05402be05d4dcd3eaf4941b2e1fe44f63927ec2d5e54c633c60779d7"
 
   url "https://github.com/zalewskigrzegorz/gzyms/releases/download/v#{version}/Gzyms-#{version}.zip"
   name "Gzyms"
